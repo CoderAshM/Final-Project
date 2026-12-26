@@ -1,4 +1,3 @@
-/*
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -14,14 +13,17 @@ public class TextManager : MonoBehaviour
     //Text Component
     public TextMeshPro Text;
 
+    /*
+    //Audio Player
+    public AudioSource AS;
+
     //The SpriteRenderer that draws the collected item
     public SpriteRenderer KeyItemPopUp;
 
     //The SpriteRenderer that draws the background
     //public SpriteRenderer Background;
 
-    //A list of all the character sprites
-    //I need to make this variables so I can reference them
+    //A list of all the Key Item Sprites
     public Sprite KeyBasket;
     public Sprite KeyBread;
     public Sprite KeyPie;
@@ -32,9 +34,13 @@ public class TextManager : MonoBehaviour
     public Sprite KeyJamJar;
     public Sprite KeyLemonade;
 
+    //List of sound clips
+    public List<AudioClip> SoundEffects;
+    */
+
     //A list of all the background sprites
-    public Sprite OutsideBG;
-    public Sprite InsideBG;
+    //public Sprite OutsideBG;
+    //public Sprite InsideBG;
 
     //A list of all the lines of dialogue
     //These will be read out by the characters in order
@@ -43,8 +49,15 @@ public class TextManager : MonoBehaviour
     //Which line of dialogue am I currently on?
     public int Index = 0;
 
+
     void Start()
     {
+        //Checking Scene
+        Scene currentScene = SceneManager.GetActiveScene();
+        Debug.Log(currentScene.name);
+
+
+
         //Here I make sure to imprint the first line of dialogue
         //on the text/sprite renderers
         ImprintLine();
@@ -68,8 +81,8 @@ public class TextManager : MonoBehaviour
         //If we've hit the end of the script. . .
         if (Index >= Lines.Count)
         {
-            //End the game
-            SceneManager.LoadScene("You Win");
+            //Next Scene
+            SceneManager.LoadScene("Main Game");
             return;
         }
 
@@ -77,6 +90,8 @@ public class TextManager : MonoBehaviour
         DialogueLine current = Lines[Index];
         //Set the text to match that line's dialogue text
         Text.text = current.Text;
+    }
+        /*
         //Find the character art the line of dialogue requests
         Character.sprite = GetCharacter(current.Character);
         //Find the background art the line of dialogue requests
@@ -107,7 +122,7 @@ public class TextManager : MonoBehaviour
         //If Background is left blank, just don't change anything
         return Background.sprite;
     }
-
+    */
 }
 
 //This line makes a class appear in the Unity Inspector
@@ -118,7 +133,9 @@ public class DialogueLine
     //A custom class that just records dialogue, a character, and a background
     //Think of it almost like a Vector3, but for story instead of position
     public string Text;
+    /*
     public string Character;
-    public string Background;
+    public string SoundEffects;
+    */
 }
-*/
+

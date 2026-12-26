@@ -3,7 +3,12 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - NPC
+  - Quest Static
+  - Non-Quest Static
+  - Door Stopper
+  - Completion Checker
   layers:
   - Default
   - TransparentFX

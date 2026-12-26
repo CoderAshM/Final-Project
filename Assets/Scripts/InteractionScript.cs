@@ -4,6 +4,8 @@ using UnityEngine.InputSystem;
 public class InteractionScript : MonoBehaviour
 {
     public bool PlayerInRange = false;
+    public bool QuestActive = false;
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
