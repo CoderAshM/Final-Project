@@ -9,7 +9,7 @@ public class PlayerScript : MonoBehaviour
     public Rigidbody2D RB;
 
     public float Speed = 5;
-    public bool Player_Movement_Enabled = true;
+    public static bool Player_Movement_Enabled = true;
     public bool Win_Condition_Met = false;
     public bool Room_Condition_Met = false;
 
@@ -51,6 +51,10 @@ public class PlayerScript : MonoBehaviour
             }
 
             RB.linearVelocity = vel;
+        }
+        if (Player_Movement_Enabled == false)
+        {
+            RB.linearVelocity = new Vector2(0,0);
         }
 
 

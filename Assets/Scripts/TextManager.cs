@@ -60,7 +60,6 @@ public class TextManager : MonoBehaviour
 
         //Here I make sure to imprint the first line of dialogue
         //on the text/sprite renderers
-        ImprintLine();
     }
 
     private void Update()
@@ -81,16 +80,16 @@ public class TextManager : MonoBehaviour
         //If we've hit the end of the script. . .
         if (Index >= Lines.Count)
         {
-            
-            //Next Scene
-            SceneManager.LoadScene("Main Game");
-            return;
-            
+            Index = 0;
+            gameObject.SetActive(false);
+            PlayerScript.Player_Movement_Enabled = true;
+
         }
 
         //Find which line of dialogue we're currently on
-        //DialogueLine current = Lines[Index];//Set the text to match that line's dialogue text
-        //Text.text = current.Text;
+        DialogueLine current = Lines[Index];
+        //Set the text to match that line's dialogue text
+        Text.text = current.Text;
     }
         /*
         //Find the character art the line of dialogue requests

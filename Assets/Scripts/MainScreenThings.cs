@@ -1,9 +1,10 @@
 using System.Collections.Generic;
 using UnityEngine;
+using static CutsceneScript;
 
 public class MainScreenThings : MonoBehaviour
 {
-    public GameObject TextBox;
+    public TextManager TextBox;
     public GameObject KeyItemDisplay;
 
     //Audio Player
@@ -32,7 +33,7 @@ public class MainScreenThings : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        TextBox.SetActive(false);
+        TextBox.gameObject.SetActive(false);
         KeyItemDisplay.SetActive(false);
     }
 
@@ -40,5 +41,11 @@ public class MainScreenThings : MonoBehaviour
     void Update()
     {
         
+    }
+    public void PlayLines(List<DialogueLine> lines)
+    {
+        TextBox.Lines = lines;
+        TextBox.gameObject.SetActive(true);
+        TextBox.ImprintLine();
     }
 }

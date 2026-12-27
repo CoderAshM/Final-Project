@@ -611,6 +611,31 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 549198203}
     m_Modifications:
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: This shop used to be a Butcher's Shop but nowadays it sells cheese too.
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[1].Text
+      value: The teen that works here seems really dedicated to their work and the
+        people who run this shop.
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 6196447940321873513, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_LocalScale.y
       value: 0.25641024
@@ -676,6 +701,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 508387547}
     m_Modifications:
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: Its full of cake
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 6196447940321873513, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_LocalScale.y
       value: 0.9
@@ -1360,8 +1405,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1526213905
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: fdde66b107cffa845bf19d7d388c91d0, type: 3}
@@ -2309,6 +2354,9 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1757784777292937513, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
       insertIndex: -1
+      addedObject: {fileID: 1642148340}
+    - targetCorrespondingSourceObject: {fileID: 1757784777292937513, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
 --- !u!224 &455260853 stripped
@@ -2610,7 +2658,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d589aaf6852fd8149a8b932d22deef80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainScreenThings
-  TextBox: {fileID: 689936072}
+  TextBox: {fileID: 1642148340}
   KeyItemDisplay: {fileID: 2126013265598162690}
   AS: {fileID: 0}
   KeyItemPopUp: {fileID: 0}
@@ -2964,6 +3012,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1082102877}
     m_Modifications:
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Anchor.x
       value: -19.914345
@@ -2984,6 +3044,14 @@ PrefabInstance:
       propertyPath: m_ConnectedRigidBody
       value: 
       objectReference: {fileID: 1674540306}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: Lines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: You pick up your things to start your day
+      objectReference: {fileID: 0}
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
       value: Desk Interact
@@ -4079,8 +4147,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1526213905
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: fdde66b107cffa845bf19d7d388c91d0, type: 3}
@@ -4594,6 +4662,18 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0.8666667
       objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -18.914345
@@ -4601,6 +4681,14 @@ PrefabInstance:
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -15.331905
+      objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: Lines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: You don't see any reason to go any further today.
       objectReference: {fileID: 0}
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
@@ -5586,6 +5674,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2034865050}
     m_Modifications:
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: Its your house. I don't know why you're reading the sign.
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 6196447940321873513, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.167
@@ -5861,6 +5969,18 @@ PrefabInstance:
       propertyPath: m_ConnectedAnchor.y
       value: -0.111111306
       objectReference: {fileID: 0}
+    - target: {fileID: 4991636629462244055, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991636629462244055, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 4991636629462244055, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 6789334107518608402, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -0.111111306
@@ -5868,6 +5988,15 @@ PrefabInstance:
     - target: {fileID: 6789334107518608402, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: 0.9999996
+      objectReference: {fileID: 0}
+    - target: {fileID: 7500344509201815480, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
+      propertyPath: Lines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7500344509201815480, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: 'The woman that owns this garden is very kind but a bit frighening in
+        a way. A warm smile but stern tone. '
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6017,6 +6146,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 222812141}
     m_Modifications:
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: You pick up your things to start your day
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.b
+      value: 0.9333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4078432
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.482353
+      objectReference: {fileID: 0}
     - target: {fileID: 6196447940321873513, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -6348,6 +6497,32 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1652525278}
     m_Modifications:
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: This shop sells Artisan Goods. Its full of condiments of all sorts.
+        It smells somewhat funny.
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[1].Text
+      value: 'The woman that works here is a bit cloying and strong herself. She
+        always seems mildly amused. '
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 6196447940321873513, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_LocalScale.y
       value: 0.23809524
@@ -6762,9 +6937,29 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0.7529413
       objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -12.265524
+      objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: Lines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: The fridge is stocked with dairy and egg products
       objectReference: {fileID: 0}
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
@@ -7166,6 +7361,18 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0.8666667
       objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -19.914345
@@ -7173,6 +7380,18 @@ PrefabInstance:
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -16.331905
+      objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: PlayerInRange
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: Lines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: You don't see any reason to go any further today.
       objectReference: {fileID: 0}
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
@@ -7681,6 +7900,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9541d86e2fd84c1d9990edf0852d74ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshPro
+--- !u!114 &1642148340
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 689936072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aee6a7456dd3f6a49ae5680db2ea32b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextManager
+  Text: {fileID: 1642148339}
+  Lines: []
+  Index: 0
 --- !u!4 &1652525278 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8662049444725859087, guid: 223ac4b7782ba2346a32797aef3c827b, type: 3}
@@ -7862,6 +8096,18 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0.8666667
       objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -19.914345
@@ -7869,6 +8115,14 @@ PrefabInstance:
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -14.331905
+      objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: Lines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: You don't see any reason to go any further today.
       objectReference: {fileID: 0}
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
@@ -8122,6 +8376,32 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 732778447}
     m_Modifications:
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: This shop sells Artisan Goods. Its full of condiments of all sorts.
+        It smells somewhat funny.
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[1].Text
+      value: 'The woman that works here is a bit cloying and strong herself. She
+        always seems mildly amused.  '
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 6196447940321873513, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_LocalScale.y
       value: 0.22727272
@@ -8283,6 +8563,31 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1219858320}
     m_Modifications:
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: This shop used to be a Butcher's Shop but nowadays it sells cheese too.
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[1].Text
+      value: The teen that works here seems really dedicated to their work and the
+        people who run this shop.
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 6196447940321873513, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_LocalScale.y
       value: 0.25641024
@@ -8434,6 +8739,31 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 525682236}
     m_Modifications:
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: '"The Bakery" It smells sweet and strongly of wheat and butter.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[1].Text
+      value: The woman that works here is constantly covered in flour and sugar but
+        she's sweet enough.
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 6196447940321873513, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_LocalScale.y
       value: 0.2
@@ -9368,6 +9698,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 607236296}
     m_Modifications:
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: '"Thats my house. Maybe you can go in another day but not today." '
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 6196447940321873513, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.25
@@ -9510,6 +9860,18 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0.8666667
       objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 255645950324345803, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -20.914345
@@ -9517,6 +9879,14 @@ PrefabInstance:
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -15.331905
+      objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: Lines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: You don't see any reason to go any further today.
       objectReference: {fileID: 0}
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
@@ -10127,6 +10497,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 877681957}
     m_Modifications:
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: '"General Store" It sells things... Generally.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[1].Text
+      value: The girl who works here is rather nice.
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 6196447940321873513, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.125
@@ -10991,6 +11385,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1384651283}
     m_Modifications:
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005681174082875093, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: Lines.Array.data[0].Text
+      value: '"Thats my Shed! Please don''t poke around there."'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929061785059959738, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5176471
+      objectReference: {fileID: 0}
     - target: {fileID: 6196447940321873513, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0625

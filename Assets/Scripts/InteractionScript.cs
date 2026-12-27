@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -5,7 +6,8 @@ public class InteractionScript : MonoBehaviour
 {
     public bool PlayerInRange = false;
     public bool QuestActive = false;
-    
+    public List<DialogueLine> Lines;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -20,7 +22,10 @@ public class InteractionScript : MonoBehaviour
         {
             if (Keyboard.current.spaceKey.wasPressedThisFrame)
             {
+                PlayerScript.Player_Movement_Enabled = false;
                 Debug.Log("Interaction test successful");
+                Camera.main.GetComponent<MainScreenThings>().PlayLines(Lines);
+                
             }
         }
 
