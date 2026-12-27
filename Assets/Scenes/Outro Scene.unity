@@ -119,6 +119,17 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!114 &270343140 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1855382209701456665, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
+  m_PrefabInstance: {fileID: 507065123}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9541d86e2fd84c1d9990edf0852d74ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshPro
 --- !u!1001 &507065123
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -215,13 +226,17 @@ PrefabInstance:
       propertyPath: m_Color.g
       value: 0.05882353
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: -5613632940220713060, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1757784777292937513, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 540437590351183207, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1942699180}
   m_SourcePrefab: {fileID: 100100000, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
 --- !u!1 &1823690088
 GameObject:
@@ -315,6 +330,34 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1942699178 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 540437590351183207, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
+  m_PrefabInstance: {fileID: 507065123}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1942699180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1942699178}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98397b3d76c695449b6e649aa0feb0d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CutsceneScript
+  Text: {fileID: 270343140}
+  Lines:
+  - CutsceneText: The sun dims on this wonderfully warm spring day.
+  - CutsceneText: As you walk down the road basket in hand you hear the familiar
+      voices of those who aided you today
+  - CutsceneText: Dressed in their springtime best and with their own tasty treats
+      and picnic gear in tow
+  - CutsceneText: Its even sweeter than the smell of the blooming flowers in the
+      trees
+  - CutsceneText: Maybe this spring break wont be so dull after all.
+  Index: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

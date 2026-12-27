@@ -211,17 +211,47 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1028390447 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1757784777292937513, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
+  m_PrefabInstance: {fileID: 8218297279942083316}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1108345367 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1855382209701456665, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
   m_PrefabInstance: {fileID: 8218297279942083316}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1028390447}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9541d86e2fd84c1d9990edf0852d74ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshPro
+--- !u!114 &1108345368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1028390447}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98397b3d76c695449b6e649aa0feb0d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CutsceneScript
+  Text: {fileID: 1108345367}
+  Lines:
+  - CutsceneText: Soft sunbeams pour in through your windows enveloping your room
+      in a warm amber glow
+  - CutsceneText: 'Gentle spring chatter seeps into your room along with the smell
+      of springtime air.
+
+'
+  - CutsceneText: It is a beautiful day.
+  - CutsceneText: To stay in bed.
+  - CutsceneText: Alas you cannot deny the day forever.
+  - CutsceneText: So its time to start
+  Index: 0
 --- !u!1001 &8218297279942083316
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -358,10 +388,14 @@ PrefabInstance:
       propertyPath: m_Color.g
       value: 0.05882353
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: -5613632940220713060, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1757784777292937513, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1108345368}
     - targetCorrespondingSourceObject: {fileID: 1757784777292937513, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}

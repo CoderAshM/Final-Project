@@ -53,8 +53,8 @@ public class TextManager : MonoBehaviour
     void Start()
     {
         //Checking Scene
-        Scene currentScene = SceneManager.GetActiveScene();
-        Debug.Log(currentScene.name);
+        //Scene currentScene = SceneManager.GetActiveScene();
+        //Debug.Log(currentScene.name);
 
 
 
@@ -81,15 +81,16 @@ public class TextManager : MonoBehaviour
         //If we've hit the end of the script. . .
         if (Index >= Lines.Count)
         {
+            
             //Next Scene
             SceneManager.LoadScene("Main Game");
             return;
+            
         }
 
         //Find which line of dialogue we're currently on
-        DialogueLine current = Lines[Index];
-        //Set the text to match that line's dialogue text
-        Text.text = current.Text;
+        //DialogueLine current = Lines[Index];//Set the text to match that line's dialogue text
+        //Text.text = current.Text;
     }
         /*
         //Find the character art the line of dialogue requests
@@ -133,6 +134,7 @@ public class DialogueLine
     //A custom class that just records dialogue, a character, and a background
     //Think of it almost like a Vector3, but for story instead of position
     public string Text;
+ 
     /*
     public string Character;
     public string SoundEffects;

@@ -81,7 +81,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 495161793
-  m_SortingLayer: -1
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: fdde66b107cffa845bf19d7d388c91d0, type: 3}
@@ -153,6 +153,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionScript
   PlayerInRange: 0
+  QuestActive: 0
+  InteractableType: 
 --- !u!50 &5248388714061312918
 Rigidbody2D:
   serializedVersion: 5

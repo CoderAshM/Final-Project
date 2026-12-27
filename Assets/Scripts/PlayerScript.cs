@@ -7,14 +7,21 @@ using UnityEngine.Rendering.Universal;
 public class PlayerScript : MonoBehaviour
 {
     public Rigidbody2D RB;
+
     public float Speed = 5;
     public bool Player_Movement_Enabled = true;
+    public bool Win_Condition_Met = false;
+    public bool Room_Condition_Met = false;
+
     public List<bool> Key_Items_Unlocked;
     public List<string> Key_Item_Names;
+
     void Start()
     {
         transform.position = new Vector2(0, 0);
         Player_Movement_Enabled = true;
+        Win_Condition_Met = false;
+        Room_Condition_Met = false;
     }
 
     void Update()
@@ -45,6 +52,7 @@ public class PlayerScript : MonoBehaviour
 
             RB.linearVelocity = vel;
         }
+
 
 
     }

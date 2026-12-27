@@ -179,6 +179,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Artisan Interrupt
       objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: NPC
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -653,7 +657,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_Name
-      value: Interactable Zone
+      value: M&C Sign
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Non-Quest Static
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -716,6 +724,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Counter Stock
       objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -748,6 +760,10 @@ PrefabInstance:
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
       value: Pastry Interact (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1429,6 +1445,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Shelf Stock (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1805,6 +1825,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Baker Interact
       objectReference: {fileID: 0}
+    - target: {fileID: 4223417121293320273, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
+      propertyPath: m_TagString
+      value: NPC
+      objectReference: {fileID: 0}
     - target: {fileID: 4731829328590957241, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -2.0999994
@@ -1864,6 +1888,10 @@ PrefabInstance:
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
       value: Plant Bed Interact (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalScale.x
@@ -2274,7 +2302,8 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: 1445143771
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: -5613632940220713060, guid: 54b2f315fb269ea44b7f3fdf87c82391, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
@@ -2347,6 +2376,10 @@ PrefabInstance:
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
       value: Cheese Table Interact
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalScale.x
@@ -2579,6 +2612,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MainScreenThings
   TextBox: {fileID: 689936072}
   KeyItemDisplay: {fileID: 2126013265598162690}
+  AS: {fileID: 0}
+  KeyItemPopUp: {fileID: 0}
+  KeyBasket: {fileID: 0}
+  KeyBread: {fileID: 0}
+  KeyPie: {fileID: 0}
+  KeyMeat: {fileID: 0}
+  KeyCheese: {fileID: 0}
+  KeyFruitBowl: {fileID: 0}
+  KeySalad: {fileID: 0}
+  KeyJamJar: {fileID: 0}
+  KeyLemonade: {fileID: 0}
+  SoundEffects: []
 --- !u!1 &525682232 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5786184106193623939, guid: 223ac4b7782ba2346a32797aef3c827b, type: 3}
@@ -2943,6 +2988,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Desk Interact
       objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
+      objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.1
@@ -3196,6 +3245,14 @@ PrefabInstance:
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -10.221271
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Name
+      value: Display Interact (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalScale.x
@@ -3486,6 +3543,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pastry Interact (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
+      objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalPosition.x
       value: -20
@@ -3603,6 +3664,10 @@ PrefabInstance:
     - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_Name
       value: Shelf Stock (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3772,9 +3837,17 @@ PrefabInstance:
       propertyPath: m_ConnectedAnchor.y
       value: -15.581905
       objectReference: {fileID: 0}
+    - target: {fileID: 3377545951298438820, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: InteractableType
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
       value: Stop Notification
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Door Stopper
       objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3835,6 +3908,14 @@ PrefabInstance:
     - target: {fileID: 8488879954027895980, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
       value: Temporary Barrier
+      objectReference: {fileID: 0}
+    - target: {fileID: 8488879954027895980, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8488879954027895980, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Untagged
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4251,6 +4332,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cashier Interruption
       objectReference: {fileID: 0}
+    - target: {fileID: 1098950173113659510, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
+      propertyPath: m_TagString
+      value: NPC
+      objectReference: {fileID: 0}
     - target: {fileID: 1264084712328103906, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
       propertyPath: m_Name
       value: General Store Counter Lady
@@ -4318,6 +4403,10 @@ PrefabInstance:
     - target: {fileID: 4223417121293320273, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
       propertyPath: m_Name
       value: General Cashier
+      objectReference: {fileID: 0}
+    - target: {fileID: 4223417121293320273, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
+      propertyPath: m_TagString
+      value: NPC
       objectReference: {fileID: 0}
     - target: {fileID: 4731829328590957241, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
       propertyPath: m_ConnectedAnchor.x
@@ -5123,6 +5212,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Win Zone
       objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Completion Checker
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5210,6 +5303,10 @@ PrefabInstance:
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
       value: Pastry Interact (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5541,6 +5638,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Clover's House Sign
       objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Non-Quest Static
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5664,6 +5765,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Gardener Interact
       objectReference: {fileID: 0}
+    - target: {fileID: 1098950173113659510, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
+      propertyPath: m_TagString
+      value: NPC
+      objectReference: {fileID: 0}
     - target: {fileID: 1264084712328103906, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
       propertyPath: m_Name
       value: Gardener
@@ -5743,6 +5848,10 @@ PrefabInstance:
     - target: {fileID: 4223417121293320273, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
       propertyPath: m_Name
       value: Gardener Interact
+      objectReference: {fileID: 0}
+    - target: {fileID: 4223417121293320273, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
+      propertyPath: m_TagString
+      value: NPC
       objectReference: {fileID: 0}
     - target: {fileID: 4731829328590957241, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
       propertyPath: m_ConnectedAnchor.x
@@ -5963,6 +6072,10 @@ PrefabInstance:
     - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_Name
       value: Desk Interact (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6283,6 +6396,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Artisan Shop Sign (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Non-Quest Static
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6324,6 +6441,10 @@ PrefabInstance:
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
       value: Plant Bed Interact
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalScale.x
@@ -7478,6 +7599,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Under Tree
       objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
+      objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalPosition.x
       value: 19
@@ -7588,6 +7713,14 @@ PrefabInstance:
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -10.221271
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Name
+      value: Display Interact (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalScale.x
@@ -7866,6 +7999,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Under Tree (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
+      objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalPosition.x
       value: 19
@@ -8033,6 +8170,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Artisan Shop Sign
       objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Non-Quest Static
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8188,7 +8329,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_Name
-      value: Interactable Zone (1)
+      value: M&C Sign (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Non-Quest Static
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8336,6 +8481,10 @@ PrefabInstance:
     - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_Name
       value: Bakery Sign
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Non-Quest Static
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8494,6 +8643,14 @@ PrefabInstance:
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -10.221271
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Name
+      value: Display Interact (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalScale.x
@@ -8723,6 +8880,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Meat Interact
       objectReference: {fileID: 0}
+    - target: {fileID: 4223417121293320273, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
+      propertyPath: m_TagString
+      value: NPC
+      objectReference: {fileID: 0}
     - target: {fileID: 4731829328590957241, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: 0
@@ -8861,6 +9022,14 @@ PrefabInstance:
     - target: {fileID: 1497344563844859254, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -10.221271
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_Name
+      value: Display Interact
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalScale.x
@@ -9251,6 +9420,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: House Interact
       objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Non-Quest Static
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9487,6 +9660,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Artisan Interact
       objectReference: {fileID: 0}
+    - target: {fileID: 4223417121293320273, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
+      propertyPath: m_TagString
+      value: NPC
+      objectReference: {fileID: 0}
     - target: {fileID: 4731829328590957241, guid: c9eeb749822df104099e0eb6bf9542bd, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: 2.0999994
@@ -9568,6 +9745,10 @@ PrefabInstance:
     - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_Name
       value: Shelf Stock (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9867,6 +10048,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Under Tree (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
+      objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalPosition.x
       value: 19
@@ -9990,6 +10175,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: General Store Sign
       objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Non-Quest Static
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10055,6 +10244,10 @@ PrefabInstance:
     - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_Name
       value: Shelf Stock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10218,6 +10411,10 @@ PrefabInstance:
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
       value: Pastry Interact
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalScale.x
@@ -10454,6 +10651,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pastry Interact (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
+      objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalPosition.x
       value: -23.5
@@ -10538,6 +10739,10 @@ PrefabInstance:
     - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_Name
       value: Pastry Interact (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298949979287478634, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
+      propertyPath: m_TagString
+      value: Quest Static
       objectReference: {fileID: 0}
     - target: {fileID: 6753113065508299808, guid: 34d5e73dbac73b94596af2447b09a0dc, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10837,6 +11042,10 @@ PrefabInstance:
     - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
       propertyPath: m_Name
       value: Shed Interact
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972101388320917787, guid: 8b935d80611366f4b9628caeb4cffffa, type: 3}
+      propertyPath: m_TagString
+      value: Non-Quest Static
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

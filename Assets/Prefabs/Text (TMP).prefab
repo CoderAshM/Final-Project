@@ -102,7 +102,6 @@ GameObject:
   - component: {fileID: 196346740113962128}
   - component: {fileID: 6784774164827512314}
   - component: {fileID: 1855382209701456665}
-  - component: {fileID: -5613632940220713060}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -275,21 +274,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_renderer: {fileID: 6784774164827512314}
   m_maskType: 0
---- !u!114 &-5613632940220713060
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1757784777292937513}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7a0ce3343fba19f449fb4d3d3f13dbe7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueManager
-  Text: {fileID: 0}
-  Lines: []
-  Index: 0
 --- !u!1 &9139298675064902473
 GameObject:
   m_ObjectHideFlags: 0
